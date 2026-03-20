@@ -1,0 +1,40 @@
+<!DOCTYPE html><html>
+<head>
+<title>Eid Mubarak</title>
+<style>
+body {
+  background: black;
+  color: lime;
+  font-family: monospace;
+  text-align: center;
+  padding-top: 100px;
+}#text {
+font-size: 26px;
+border-right: 3px solid lime;
+display: inline-block;
+white-space: pre;
+overflow: hidden;
+}
+
+.moon {
+font-size: 40px;
+margin-bottom: 20px;
+}
+</style>
+
+</head><body><div class="moon">🌙✨</div>
+<div id="text"></div><script>
+let message = "EID MUBARAK\n\nFrom: ZOHAIB AHMED 💚";
+let i = 0;
+
+function typeWriter() {
+  if (i < message.length) {
+    document.getElementById("text").innerHTML += message.charAt(i);
+    i++;
+    setTimeout(typeWriter, 80);
+  }
+}
+
+typeWriter();
+</script></body>
+</html>
